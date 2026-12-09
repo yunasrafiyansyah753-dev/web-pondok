@@ -106,7 +106,7 @@ export default function App() {
     { nama: "Al-Ustadz Rizky Adam Rafael", jabatan: "Dewan Pengajar", foto: "orang/adam.jpg" },
     { nama: "Al-Ustadz Muhammad Faizal Ramadhan", jabatan: "Dewan Pengajar", foto: "orang/faizal.jpg" },
     { nama: "Al-Ustadz Naufal Nabawi Albantani", jabatan: "Dewan Pengajar", foto: "orang/naufal.jpg" },
-    { nama: "Al-Ustadzah Nurasiyah", jabatan: "Dewan Pengajar", foto: "orang/nurasiyah.jpg" },
+    { nama: "Al-Ustadzah Nurasiyah", jabatan: "Dewan Pengajar", foto: "orang/aas.jpg" },
     { nama: "Al-Ustadzah Regita Putri Azzahra", jabatan: "Dewan Pengajar", foto: "orang/regita.jpg" },
     { nama: "Al-Ustadzah Shireen Tsamrotul Puadah", jabatan: "Dewan Pengajar", foto: "orang/siren.jpg" },
     { nama: "Al-Ustadzah Bunga Ramadhani", jabatan: "Dewan Pengajar", foto: "orang/bunga.jpg" },
