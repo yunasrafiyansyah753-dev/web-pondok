@@ -45,8 +45,6 @@ export default function App() {
     { judul: "Kegiatan Pramuka & Kepemimpinan", kategori: "Pramuka", foto: "kegiatan/pramuka7.jpg" },
     { judul: "Kegiatan Pramuka & Kepemimpinan", kategori: "Pramuka", foto: "kegiatan/pramuka8.jpg" },
     { judul: "Kegiatan Pramuka & Kepemimpinan", kategori: "Pramuka", foto: "kegiatan/pramuka9.jpg" },
-    { judul: "Halaqah Tahfidz Al-Quran", kategori: "Tahfidz", foto: "kegiatan/tahfiz1.jpg" },
-    { judul: "Praktik Pidato 3 Bahasa", kategori: "Akademik", foto: "kegiatan/pidato1.jpg" },
     { judul: "Kegiatan Hadroh", kategori: "Ekstrakurikuler", foto: "kegiatan/hadroh1.jpg" },
     { judul: "Kegiatan Olahraga", kategori: "Ekstrakurikuler", foto: "kegiatan/olahraga1.jpg" },
     { judul: "Kegiatan Olahraga", kategori: "Ekstrakurikuler", foto: "kegiatan/olahraga2.jpg" },
