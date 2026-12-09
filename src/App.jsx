@@ -213,7 +213,12 @@ export default function App() {
             </p>
           </div>
           <div className="bg-emerald-900 rounded-3xl p-8 sm:p-10 text-white shadow-xl border border-emerald-800 space-y-6">
-            <h3 className="text-2xl font-bold text-amber-300">Visi & Karakter Utama</h3>
+            <div className="space-y-2">
+              <p className="text-amber-300 text-lg sm:text-xl font-bold text-right" dir="rtl" lang="ar">
+                المحافظة على القديم الصالح والأخذ بالجديد الأصلح
+              </p>
+              <h3 className="text-2xl font-bold text-amber-300">Visi & Karakter Utama</h3>
+            </div>
             <ul className="space-y-4 text-emerald-100 text-sm">
               <li className="flex items-start space-x-3"><Star className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" /><span>Khodimul Ma'had: Dr. Syarifudin Hamzah, S.Pd.I., M.Pd.</span></li>
               <li className="flex items-start space-x-3"><Star className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" /><span>Dewan Pembina: KH. Embay Mulya Syarief & Drs. KH. Jarkasih, M.Pd.</span></li>
@@ -242,8 +247,8 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <span className="text-emerald-700 font-bold uppercase text-xs tracking-widest bg-emerald-100 px-3.5 py-1.5 rounded-full">Kurikulum Unggulan</span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900">Program & Jenjang Pendidikan</h2>
-            <p className="text-slate-600">Pilihan jalur pendidikan formal terbaik untuk masa depan buah hati Anda.</p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900">Program, Sistem & Kompetensi</h2>
+            <p className="text-slate-600">Pilihan jalur pendidikan formal wajib mukim serta kompetensi lulusan sesuai kurikulum pondok.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-white p-8 sm:p-10 rounded-3xl shadow-lg border border-slate-200 space-y-4">
@@ -251,18 +256,66 @@ export default function App() {
               <h3 className="text-2xl font-bold text-slate-900">1. Program Reguler (6 Tahun)</h3>
               <p className="text-slate-600 text-sm">Khusus lulusan SD/MI wajib mukim:</p>
               <ul className="list-disc list-inside text-slate-700 text-sm space-y-1.5 font-medium">
-                <li>Madrasah Tsanawiyah (MTs) - 3 Tahun</li>
-                <li>Madrasah Aliyah (MA) - 3 Tahun</li>
+                <li>Madrasah Tsanawiyah (MTs) - Masa tempuh 3 Tahun</li>
+                <li>Madrasah Aliyah (MA) - Masa tempuh 3 Tahun</li>
               </ul>
             </div>
             <div className="bg-white p-8 sm:p-10 rounded-3xl shadow-lg border border-slate-200 space-y-4">
               <div className="bg-amber-100 text-amber-800 w-16 h-16 rounded-2xl flex items-center justify-center font-bold"><Award className="h-8 w-8" /></div>
-              <h3 className="text-2xl font-bold text-slate-900">2. Program Takhasus (3 Tahun)</h3>
-              <p className="text-slate-600 text-sm">Khusus lulusan MTs/SMP:</p>
+              <h3 className="text-2xl font-bold text-slate-900">2. Program Takhasus / Extension (3 Tahun)</h3>
+              <p className="text-slate-600 text-sm">Khusus lulusan MTs/SMP wajib mukim:</p>
               <ul className="list-disc list-inside text-slate-700 text-sm space-y-1.5 font-medium">
                 <li>Program Madrasah Aliyah (MA) 3 Tahun</li>
                 <li>1 Semester fokus penyetaraan Bahasa Arab & Inggris serta Tahsin Al-Qur'an</li>
               </ul>
+            </div>
+          </div>
+
+          {/* Sistem Pendidikan & Kompetensi */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div className="bg-white p-8 sm:p-10 rounded-3xl shadow-lg border border-slate-200 space-y-5">
+              <div className="flex items-center space-x-3">
+                <div className="bg-emerald-100 text-emerald-800 w-12 h-12 rounded-2xl flex items-center justify-center"><Clock className="h-6 w-6" /></div>
+                <h3 className="text-2xl font-bold text-slate-900">Sistem Pendidikan</h3>
+              </div>
+              <div className="space-y-4 text-sm text-slate-700 leading-relaxed">
+                <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                  <h4 className="font-bold text-emerald-900 mb-1">1. Intrakurikuler</h4>
+                  <p>Diberikan secara klasikal dengan alokasi waktu belajar mulai pukul <b>07.00 WIB s.d. 12.00 WIB</b> dan pukul <b>14.00 WIB s.d. 15.00 WIB</b>.</p>
+                </div>
+                <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                  <h4 className="font-bold text-emerald-900 mb-1">2. Ekstrakurikuler</h4>
+                  <p>Memberikan pengetahuan praktis agar lulusan siap terjun di masyarakat: khutbah Jum'at, memandikan & menshalatkan jenazah, imam shalat, tilawah & tahfidz Al-Qur'an, pidato 3 bahasa (Arab, Inggris, Indonesia), pramuka, karate, kaligrafi, letter, janur, lukis, sablon, drumband, band, nasyid, qosidah, marawis, menjahit, jurnalistik, latihan dasar kepemimpinan, olahraga (senam, sepakbola, futsal, basket, badminton, takraw, voli), komputer, MC, diskusi, puisi, teater, panahan, renang, dan lain-lain.</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-8 sm:p-10 rounded-3xl shadow-lg border border-slate-200 space-y-5">
+              <div className="flex items-center space-x-3">
+                <div className="bg-amber-100 text-amber-800 w-12 h-12 rounded-2xl flex items-center justify-center"><Sparkles className="h-6 w-6" /></div>
+                <h3 className="text-2xl font-bold text-slate-900">Kompetensi Lulusan</h3>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                <div className="bg-emerald-50/70 p-5 rounded-2xl border border-emerald-200 space-y-2">
+                  <h4 className="font-bold text-emerald-900">A. General Competency</h4>
+                  <ol className="list-decimal list-inside text-slate-700 space-y-1.5">
+                    <li>Teaching Methodology (for secondary school)</li>
+                    <li>Basic General English</li>
+                    <li>Basic General Arabic</li>
+                    <li>Fathul Kutub (Kitab-kitab klasik)</li>
+                    <li>Basic Information Technology (Computer Application)</li>
+                  </ol>
+                </div>
+                <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 space-y-2">
+                  <h4 className="font-bold text-amber-900">B. Management & Skill</h4>
+                  <ol className="list-decimal list-inside text-slate-700 space-y-1.5">
+                    <li>Organization and Management</li>
+                    <li>Public Speaking</li>
+                    <li>Art & Calligraphy</li>
+                    <li>Research Methodology</li>
+                  </ol>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -272,38 +325,80 @@ export default function App() {
       <section id="brosur" className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 bg-white">
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <span className="text-emerald-700 font-bold uppercase text-xs tracking-widest bg-emerald-50 px-3.5 py-1.5 rounded-full border border-emerald-200">Informasi Resmi Brosur</span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900">Fasilitas, Syarat & Ekstrakurikuler</h2>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900">Penerimaan Santri Baru, Seleksi & Fasilitas</h2>
+          <p className="text-slate-600 text-sm sm:text-base">
+            Layanan pendaftaran dibuka secara <b>online & offline</b> di kantor sekretariat pondok mulai awal tahun hingga kuota terpenuhi. Kami juga menerima <b>santri pindahan</b> dari lembaga pendidikan dengan sistem ajar dan kurikulum yang sama.
+          </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="bg-slate-50 p-8 rounded-3xl shadow-sm border border-slate-200 space-y-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="bg-slate-50 p-7 rounded-3xl shadow-sm border border-slate-200 space-y-4">
             <div className="bg-teal-100 text-teal-800 w-14 h-14 rounded-2xl flex items-center justify-center font-bold"><MapPin className="h-7 w-7" /></div>
             <h3 className="text-xl font-bold text-slate-900">Fasilitas Pesantren</h3>
-            <ul className="text-slate-600 text-sm space-y-2">
+            <ul className="text-slate-600 text-sm space-y-1.5">
               <li>• Asrama dengan kamar mandi di dalam</li>
               <li>• Musholla & Gedung Sekolah</li>
-              <li>• Lapangan Olahraga & Saung</li>
-              <li>• Koperasi/Kantin & Wartel</li>
+              <li>• Ruang Perkantoran & Saung</li>
+              <li>• Lapangan Olahraga</li>
+              <li>• Koperasi/Kantin, Wartel, dll.</li>
             </ul>
           </div>
 
-          <div className="bg-slate-50 p-8 rounded-3xl shadow-sm border border-slate-200 space-y-4">
+          <div className="bg-slate-50 p-7 rounded-3xl shadow-sm border border-slate-200 space-y-4">
             <div className="bg-amber-100 text-amber-800 w-14 h-14 rounded-2xl flex items-center justify-center font-bold"><FileText className="h-7 w-7" /></div>
-            <h3 className="text-xl font-bold text-slate-900">Syarat Berkas Masuk</h3>
-            <ul className="text-slate-600 text-sm space-y-2">
-              <li>• Datang bersama orang tua/wali</li>
-              <li>• Salinan Ijazah dilegalisir (3 lbr)</li>
-              <li>• Salinan NISN & Akta Kelahiran</li>
-              <li>• Pas foto 3x4 (5 lembar)</li>
-            </ul>
+            <h3 className="text-xl font-bold text-slate-900">Proses & Berkas Masuk</h3>
+            <ol className="text-slate-600 text-sm space-y-1.5 list-decimal list-inside">
+              <li>Daftar bersama orang tua/wali</li>
+              <li>Ikuti tes tulisan & praktik</li>
+              <li>Lengkapi berkas setelah lulus:
+                <ul className="pl-4 pt-1 space-y-1 text-xs text-slate-600">
+                  <li>- Formulir data diri</li>
+                  <li>- 3 lbr salinan ijazah legalisir*</li>
+                  <li>- 1 lbr SKL & NISN*</li>
+                  <li>- 5 lbr foto hitam putih 3x4 (seragam putih, berjilbab putih bagi putri)</li>
+                  <li>- 1 lbr salinan akta kelahiran</li>
+                </ul>
+              </li>
+            </ol>
+            <p className="text-[11px] text-slate-500 italic">*Dapat menyusul jika belum didapat.</p>
           </div>
 
-          <div className="bg-slate-50 p-8 rounded-3xl shadow-sm border border-slate-200 space-y-4">
+          <div className="bg-slate-50 p-7 rounded-3xl shadow-sm border border-slate-200 space-y-4">
             <div className="bg-emerald-100 text-emerald-800 w-14 h-14 rounded-2xl flex items-center justify-center font-bold"><CheckSquare className="h-7 w-7" /></div>
-            <h3 className="text-xl font-bold text-slate-900">Ekstrakurikuler & Praktik</h3>
-            <p className="text-slate-600 text-sm leading-relaxed">
-              Khutbah Jumat, memandikan & menshalatkan jenazah, imam shalat, tahfidz, pidato 3 bahasa, pramuka, karate, kaligrafi, letter, janur, lukis, sablon, drumband, band, nasyid, qosidah, marawis, menjahit, jurnalistik, teater, renang, dan olahraga lengkap.
-            </p>
+            <h3 className="text-xl font-bold text-slate-900">Materi, Waktu & Hasil Seleksi</h3>
+            <div className="text-slate-600 text-sm space-y-2.5">
+              <div>
+                <p className="font-bold text-slate-800 text-xs uppercase tracking-wide mb-1">Materi Tes:</p>
+                <p>Membaca Al-Qur'an, Praktek Shalat, Bahasa Inggris, Menulis Arab, Matematika, & Psikotes.</p>
+              </div>
+              <div>
+                <p className="font-bold text-slate-800 text-xs uppercase tracking-wide mb-1">Waktu Seleksi:</p>
+                <p>Setiap hari <b>Sabtu</b> atau sesuai kesepakatan dengan panitia seleksi.</p>
+              </div>
+              <div>
+                <p className="font-bold text-slate-800 text-xs uppercase tracking-wide mb-1">Hasil Seleksi:</p>
+                <p>Diumumkan pada <b>hari yang sama</b> setelah tes dilaksanakan.</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-slate-50 p-7 rounded-3xl shadow-sm border border-slate-200 space-y-4">
+            <div className="bg-emerald-100 text-emerald-800 w-14 h-14 rounded-2xl flex items-center justify-center font-bold"><Users className="h-7 w-7" /></div>
+            <h3 className="text-xl font-bold text-slate-900">Contact Person PPSB</h3>
+            <ul className="text-slate-600 text-sm space-y-3">
+              <li>
+                <span className="font-semibold text-slate-800 block">1. Ustadz Dr. Syarifudin Hamzah, S.Pd.I., M.Pd.</span>
+                <a href="https://wa.me/6281284867512" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-bold hover:underline">0812-8486-7512</a>
+              </li>
+              <li>
+                <span className="font-semibold text-slate-800 block">2. Panitia PPSB</span>
+                <a href="https://wa.me/6285956151322" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-bold hover:underline">0859-5615-1322</a>
+              </li>
+              <li>
+                <span className="font-semibold text-slate-800 block">3. Ustadzah Intan Fajri, S.K.M.</span>
+                <a href="https://wa.me/6281385777063" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-bold hover:underline">0813-8577-7063</a>
+              </li>
+            </ul>
           </div>
         </div>
 
@@ -322,7 +417,7 @@ export default function App() {
             <div className="space-y-3">
               <div className="flex items-start space-x-2.5">
                 <span className="font-bold text-amber-600">1.</span>
-                <span><b>Lemari:</b> Dibeli di pesantren untuk keseragaman ukuran dan bentuk.</span>
+                <span><b>Lemari:</b> Di pesantren untuk keseragaman ukuran dan bentuk.</span>
               </div>
               <div className="flex items-start space-x-2.5">
                 <span className="font-bold text-amber-600">2.</span>
@@ -330,7 +425,7 @@ export default function App() {
               </div>
               <div className="flex items-start space-x-2.5">
                 <span className="font-bold text-amber-600">3.</span>
-                <span><b>Seragam Sekolah:</b> Dibuat di tempat jahit pesantren atau tempat lain sesuai ketentuan seragam.</span>
+                <span><b>Seragam Sekolah:</b> Dibuat di tempat jahit pesantren atau tempat lain sesuai ketentuan seragam pesantren.</span>
               </div>
               <div className="flex items-start space-x-2.5">
                 <span className="font-bold text-amber-600">4.</span>
@@ -344,11 +439,15 @@ export default function App() {
               </div>
               <div className="flex items-start space-x-2.5">
                 <span className="font-bold text-amber-600">6.</span>
-                <span><b>Seprei:</b> Dibeli di pesantren.</span>
+                <span><b>Seprei & Bantal:</b> Bawa masing-masing.</span>
               </div>
               <div className="flex items-start space-x-2.5">
                 <span className="font-bold text-amber-600">7.</span>
-                <span><b>Tas Sandal:</b> Dibeli di pesantren.</span>
+                <span><b>Tas & Sandal.</b></span>
+              </div>
+              <div className="flex items-start space-x-2.5">
+                <span className="font-bold text-amber-600">8.</span>
+                <span>Hal-hal yang kurang jelas dapat ditanyakan kepada Panitia Penerimaan Santri Baru (PPSB).</span>
               </div>
             </div>
           </div>
@@ -371,16 +470,21 @@ export default function App() {
             </div>
 
             {[
-              { jam: "03.40 - 04.00", kegiatan: "Sholat tahajud dan Persiapan Sholat subuh berjama'ah" },
+              { jam: "03.40 - 04.00", kegiatan: "Sholat tahajud dan persiapan Sholat subuh berjama'ah" },
               { jam: "04.30 - 05.00", kegiatan: "Sholat Subuh berjama'ah dan membaca al-Qur'an" },
-              { jam: "05.00 - 05.50", kegiatan: "Kegiatan bahasa (Lughotul Mufradat & Mubadatsah), olahraga dan pengajian kitab salaf (klasik)" },
+              { jam: "05.00 - 05.50", kegiatan: "Kegiatan bahasa (Ilqoul Mufrodat & Muhadatsah), olahraga dan pengajian kitab salaf (klasik)" },
               { jam: "05.50 - 06.50", kegiatan: "Sarapan pagi, mandi, sholat dhuha dan persiapan masuk kelas" },
-              { jam: "06.50 - 12.05", kegiatan: "KBM (Kegiatan Belajar Mengajar) dengan jeda istirahat pertama (08.30) dan kedua (10.30)" },
-              { jam: "12.05 - 14.20", kegiatan: "Sholat dzuhur berjama'ah, makan siang, dan istirahat" },
-              { jam: "14.20 - 15.45", kegiatan: "KBM lanjutan & Sholat ashar berjama'ah" },
+              { jam: "06.50 - 12.05", kegiatan: "KBM (4 jam pelajaran, @55 menit/jam) dengan jeda istirahat I (08.30 - 09.00) & istirahat II (10.30 - 10.45)" },
+              { jam: "12.05 - 12.45", kegiatan: "Sholat dzuhur berjama'ah" },
+              { jam: "12.45 - 14.20", kegiatan: "Makan siang dan istirahat" },
+              { jam: "14.20 - 15.05", kegiatan: "KBM (1 jam pelajaran, 45 menit)" },
+              { jam: "15.05 - 15.45", kegiatan: "Sholat ashar berjama'ah" },
               { jam: "15.45 - 17.00", kegiatan: "Free time, olahraga, ekstrakurikuler, dll." },
-              { jam: "17.00 - 18.00", kegiatan: "Makan sore, mandi, persiapan sholat magrib, & ibadah amaliyah di musholla" },
-              { jam: "18.00 - 19.45", kegiatan: "Sholat magrib berjama'ah, pengajian al-Qur'an per-kelompok, & Sholat isya" },
+              { jam: "17.00 - 17.30", kegiatan: "Makan sore, mandi dan persiapan sholat Magrib" },
+              { jam: "17.30 - 18.00", kegiatan: "Kegiatan ibadah amaliyah di musholla: tadarusan, hafalan al-Qur'an, kultum, dsb." },
+              { jam: "18.00 - 18.15", kegiatan: "Sholat magrib berjama'ah" },
+              { jam: "18.15 - 19.15", kegiatan: "Pengajian al-Qur'an per-kelompok" },
+              { jam: "19.15 - 19.45", kegiatan: "Sholat isya berjama'ah dan membaca al-Qur'an" },
               { jam: "20.00 - 22.00", kegiatan: "Belajar malam (informal) di luar kamar" },
               { jam: "22.00 - 03.30", kegiatan: "Istirahat dan tidur malam" }
             ].map((jadwal, idx) => (
@@ -389,8 +493,9 @@ export default function App() {
                 <div className="sm:col-span-3">{jadwal.kegiatan}</div>
               </div>
             ))}
-            <div className="pt-4 text-xs text-amber-200 italic bg-emerald-950/60 p-5 rounded-2xl border border-emerald-700">
-              *Catatan Hari Ahad (Libur): Kuliah subuh, kegiatan pengembangan bahasa & olahraga pagi, serta waktu bebas untuk ekstrakurikuler santri.
+            <div className="pt-4 text-xs text-amber-200 bg-emerald-950/60 p-5 rounded-2xl border border-emerald-700 space-y-1">
+              <p className="font-bold not-italic text-amber-300">Kegiatan Hari Ahad (Hari Libur):</p>
+              <p><b>Ba'da Subuh:</b> Kuliah Subuh &nbsp;|&nbsp; <b>06.00 - 08.00:</b> Pengembangan Bahasa & Olahraga &nbsp;|&nbsp; <b>08.00 - 17.00:</b> Free time, olahraga, ekstrakurikuler, dll.</p>
             </div>
           </div>
         </div>
@@ -566,32 +671,41 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             <div className="bg-white p-8 sm:p-10 rounded-3xl shadow-lg border border-slate-200 space-y-6">
               <div className="border-b pb-4">
-                <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full uppercase">Sekali Bayar (Awal Masuk)</span>
-                <h3 className="text-2xl font-bold text-slate-900 mt-2">Biaya Pendaftaran</h3>
+                <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full uppercase">Dibayarkan Setelah Dinyatakan Lulus</span>
+                <h3 className="text-2xl font-bold text-slate-900 mt-2">Biaya Masuk Santri Baru</h3>
               </div>
               <ul className="space-y-3.5 text-slate-700 text-sm">
-                <li className="flex justify-between py-1.5 border-b border-dashed"><span>Pendaftaran dan Tes</span><span className="font-semibold text-slate-900">Rp 50.000</span></li>
-                <li className="flex justify-between py-1.5 border-b border-dashed"><span>Infaq Pembangunan</span><span className="font-semibold text-slate-900">Rp 700.000</span></li>
-                <li className="flex justify-between py-1.5 border-b border-dashed"><span>Pemeliharaan, Kasur, Lemari & Meja</span><span className="font-semibold text-slate-900">Rp 800.000</span></li>
+                <li className="flex justify-between py-1.5 border-b border-dashed"><span>1. Pendaftaran dan Test</span><span className="font-semibold text-slate-900">Rp 50.000</span></li>
+                <li className="flex justify-between py-1.5 border-b border-dashed"><span>2. Infak Pembangunan Pesantren</span><span className="font-semibold text-slate-900">Rp 700.000</span></li>
+                <li className="flex justify-between py-1.5 border-b border-dashed"><span>3. Pemeliharaan Lemari, Kasur, Meja</span><span className="font-semibold text-slate-900">Rp 700.000</span></li>
+                <li className="flex justify-between py-1.5 border-b border-dashed"><span>4. SPP Bulan Juli 2027</span><span className="font-semibold text-slate-900">Rp 500.000</span></li>
+                <li className="flex justify-between py-1.5 border-b border-dashed"><span>5. Buku Paket 1 Tahun</span><span className="font-semibold text-slate-900">Rp 745.000</span></li>
+                <li className="flex justify-between py-1.5 border-b border-dashed"><span>6. Baju Olahraga</span><span className="font-semibold text-slate-900">Rp 200.000</span></li>
+                <li className="flex justify-between py-1.5 border-b border-dashed"><span>7. ID Card Santri & Cashless</span><span className="font-semibold text-slate-900">Rp 100.000</span></li>
               </ul>
               <div className="pt-2 flex justify-between items-center bg-emerald-50 p-5 rounded-2xl border border-emerald-200">
-                <span className="font-bold text-slate-900">Total Awal Masuk</span>
-                <span className="font-extrabold text-xl text-emerald-800">Rp 1.550.000</span>
+                <span className="font-bold text-slate-900">Total Biaya Masuk</span>
+                <span className="font-extrabold text-xl text-emerald-800">Rp 2.995.000</span>
               </div>
             </div>
 
-            <div className="bg-white p-8 sm:p-10 rounded-3xl shadow-lg border border-slate-200 space-y-6">
-              <div className="border-b pb-4">
-                <span className="text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-full uppercase">Rutinitas</span>
-                <h3 className="text-2xl font-bold text-slate-900 mt-2">Iuran Bulanan</h3>
+            <div className="bg-white p-8 sm:p-10 rounded-3xl shadow-lg border border-slate-200 space-y-6 flex flex-col justify-between">
+              <div className="space-y-6">
+                <div className="border-b pb-4">
+                  <span className="text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-full uppercase">Rutinitas</span>
+                  <h3 className="text-2xl font-bold text-slate-900 mt-2">Biaya Bulanan Santri</h3>
+                </div>
+                <ul className="space-y-3.5 text-slate-700 text-sm">
+                  <li className="flex justify-between py-1.5 border-b border-dashed"><span>1. Uang Makan 3x Sehari</span><span className="font-semibold text-slate-900">Rp 300.000</span></li>
+                  <li className="flex justify-between py-1.5 border-b border-dashed"><span>2. SPP, Listrik, Air dan Asrama</span><span className="font-semibold text-slate-900">Rp 200.000</span></li>
+                </ul>
+                <div className="pt-2 flex justify-between items-center bg-amber-50 p-5 rounded-2xl border border-emerald-200">
+                  <span className="font-bold text-slate-900">Total Per Bulan</span>
+                  <span className="font-extrabold text-xl text-amber-700">Rp 500.000</span>
+                </div>
               </div>
-              <ul className="space-y-3.5 text-slate-700 text-sm">
-                <li className="flex justify-between py-1.5 border-b border-dashed"><span>Makan 3X Sehari</span><span className="font-semibold text-slate-900">Rp 300.000</span></li>
-                <li className="flex justify-between py-1.5 border-b border-dashed"><span>SPP, Listrik, Air, dan Asrama</span><span className="font-semibold text-slate-900">Rp 200.000</span></li>
-              </ul>
-              <div className="pt-2 flex justify-between items-center bg-amber-50 p-5 rounded-2xl border border-emerald-200">
-                <span className="font-bold text-slate-900">Total Per Bulan</span>
-                <span className="font-extrabold text-xl text-amber-700">Rp 500.000</span>
+              <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-xs sm:text-sm text-emerald-900 leading-relaxed">
+                <b>Info Beasiswa:</b> Pesantren Daar el-Ilmi ITH Serang Banten memiliki <b>program gratis beasiswa</b> bagi santriwan dan santriwati yatim piatu serta dhuafa yang memenuhi syarat.
               </div>
             </div>
           </div>
@@ -661,9 +775,9 @@ export default function App() {
                   <span>Buka Titik Lokasi di Google Maps</span>
                 </a>
               </div>
-              <div className="flex items-center space-x-3 text-sm text-slate-300 pt-2">
-                <Phone className="h-5 w-5 text-amber-400 shrink-0" />
-                <span>0859-5615-1322 / 0812-8486-7512</span>
+              <div className="flex items-start space-x-3 text-sm text-slate-300 pt-2">
+                <Phone className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                <span>0859-5615-1322 (Panitia PPSB) / 0812-8486-7512 (Ust. Dr. Syarifudin) / 0813-8577-7063 (Ustdz. Intan Fajri)</span>
               </div>
               <div className="flex items-center space-x-3 text-sm text-slate-300">
                 <Mail className="h-5 w-5 text-amber-400 shrink-0" />
