@@ -1,13 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="id" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#064e3b" />
     <title>Ponpes Modern Daar El Ilmi Ibnu Titi Hamzah</title>
+    <meta
+      name="description"
+      content="Pondok Pesantren Modern Daar el-Ilmi Ibnu Titi Hamzah, Serang Banten. Memadukan kurikulum Pondok Modern Gontor, Kementerian Agama (MTs & MA), Tahfidz Al-Qur'an 30 Juz, dan kajian kitab salafi. PSB 2027/2028 dibuka."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pondok Pesantren Modern Daar el-Ilmi Ibnu Titi Hamzah" />
+    <meta
+      property="og:description"
+      content="Merawat Tradisi, Merespons Modernisasi • Education For All — Mencetak Saintis yang Hafal Al-Qur'an. Info PSB 2027/2028."
+    />
+    <meta property="og:image" content="/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              serif: ['"Playfair Display"', 'Georgia', 'serif'],
+              arabic: ['"Amiri"', 'serif'],
+            },
+          },
+        },
+      };
+    </script>
   </head>
-  <body>
+  <body class="bg-[#faf8f4] text-slate-800 antialiased selection:bg-amber-400 selection:text-emerald-950">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
